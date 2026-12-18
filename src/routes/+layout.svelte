@@ -3,7 +3,7 @@
 	import { AppShell, AppBar } from '@skeletonlabs/skeleton';
 
 		// use it in the svelte fragment below 
-	import Header from '$lib/components/Header.svelte';
+	import Header from '#lib/components/Header.svelte';
 
 	// Floating UI for Popups
 	import { computePosition, autoUpdate, flip, shift, offset, arrow } from '@floating-ui/dom';

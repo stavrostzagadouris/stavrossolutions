@@ -24,7 +24,7 @@ If you clone this for your own site, styling lives in a few places:
 - **Homepage content** — `src/routes/+page.svelte` (intro text and the auto-generated article list).
 - **Article pages** — `src/routes/articles/post.svelte` is the wrapper every article renders inside (title + date). Article typography comes from Tailwind's `prose` classes applied in the layout.
 - **Global CSS tweaks** — `src/app.postcss` (e.g. the blockquote styling). Everything else is Tailwind utility classes inline in the components.
-- **Code block colors** — the shiki `github-dark` theme in `svelte.config.js`.
+- **Code block colors** — the shiki `github-dark` theme in `vite.config.ts`.
 
 ## Local dev
 
